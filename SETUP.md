@@ -11,6 +11,7 @@
 - 仅使用仓库内静态 SVG 与统一配色 `shields.io` `flat-square` 徽章，不依赖不稳定第三方统计卡（如 `github-readme-stats` / `capsule-render`）。
 - 保留顶部快捷链接徽章栏（含网站、Publications、SAVE、X `@argonx12`、Email）、终端速览块、分领域 Tech Stack 徽章表，以及底部直接展开的青绿色贡献蛇动画。
 - 当前研究为 WAM 记忆与原生长程训练，已有代码实验和初步结果，尚无正式论文；另有一篇 WAM 方向（非记忆）的 AAAI 2027 一作已接收，题目暂不公开，README 只以徽章和 `accepted/` 行展示（2026-12-13）；结合 simulation、robotics benchmarks 与 RL post-training 开展验证。硕士研究突出 Latent VAE、OT Flow Matching、Diffusion Models、DiT 与 CFG 经验，本科及学历保留为背景。
+- 2026-12-13 求职导向改版（本人确认）：Hero 改为 "World–Action Models · Long-Horizon Memory"，右上角改为 "AAAI-27 · ICLR '26 · FIRST AUTHOR"；Research Map 阶段标记改为 "AAAI-27 ACCEPTED · MEMORY ONGOING"；徽章栏顺序为 Website / AAAI-27 / ICLR 2026 / Publications（8，含 1 篇待公开）/ CV / X / Email；终端速览新增 `published/`；Selected Work 改为 AAAI-27 纯文字占位行 + SAVE（stDiff 移除，保留在学术主页论文页）；Technical Stack 四行。AAAI-27 只写 "WAM 方向、一作、已接收"，公开前不写题目和具体主题。
 - SAVE 已置顶到个人页；仓库是 `fdu-wangfeilab/sc-save`，README 附 OpenReview、arXiv 与 Code 链接；stDiff 链接 `fdu-wangfeilab/stDiff`。
 - GitHub 个人资料栏已同步具身智能 Bio、`Shanghai, China`、邮箱与 X `@argonx12`；`l1jiahao/l1jiahao` 与 `l1jiahao/l1jiahao.github.io` 仓库 Homepage 已更新为 `https://argonx.dev`。账号 Website（`blog`）字段因当前 `gh` token 缺少 `user` scope 暂仍为 `https://l1jiahao.github.io`（可自动跳转至 `https://argonx.dev`），待补充 `gh auth refresh -h github.com -s user` 或在 GitHub Profile 设置中改为 `https://argonx.dev`。
 - 私有贡献显示此前已开启；私人仓库的内容不会因此公开。
